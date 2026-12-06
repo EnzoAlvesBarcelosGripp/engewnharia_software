@@ -1,0 +1,8 @@
+# Histórias de exemplo (domínio: loja virtual). Misturam boas histórias e problemas típicos.
+Como cliente, quero pagar meu pedido com cartão de crédito, para concluir a compra sem sair do site.
+Como cliente, quero uma tela de busca rápida e fácil de usar, para encontrar produtos.
+Quero que o sistema envie e-mails.
+Como gerente, quero cadastrar produtos e gerar relatórios de vendas e exportar para Excel, para acompanhar o negócio.
+Como administrador, quero armazenar os pedidos em MySQL, para consultar o histórico.
+Como cliente, quero rastrear a entrega depois da história de pagamento, para saber quando o pedido chega.
+Como cliente, quero redefinir minha senha por e-mail, para recuperar o acesso à minha conta.
